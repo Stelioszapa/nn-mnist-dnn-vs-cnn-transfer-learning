@@ -36,17 +36,32 @@ The CNN beats the DNN on MNIST while using about 5× fewer parameters. Transfer 
 
 The full analysis, with training curves, is in the [report](report/report_gr.pdf) (in Greek).
 
+## Results (figures)
+
+Sample Fashion-MNIST images used in Question 2:
+
+<p align="center"><img src="report/figures/fashion_mnist_samples.png" width="70%"></p>
+
+Training/validation loss and accuracy for the CNN trained from scratch (fold 1):
+
+<p align="center"><img src="report/figures/cnn_from_scratch_fold1_training.png" width="70%"></p>
+
 ## Repository structure
 
 ```
-notebooks/q1_dnn_vs_cnn_mnist.ipynb   # Question 1: saves erotima1.csv and best_DNN.h5 / best_CNN.h5
-report/report_gr.pdf                  # written report covering Q1 and Q2 (Greek)
+notebooks/q1_dnn_vs_cnn_mnist.ipynb                  # Question 1: saves erotima1.csv and best_DNN.h5 / best_CNN.h5
+notebooks/q2_transfer_learning_fashion_mnist.ipynb   # Question 2: loads the .h5 models and saves erotima2.csv
+report/report_gr.pdf                                 # written report covering Q1 and Q2 (Greek)
+report/figures/                                      # plots referenced above
 requirements.txt
 ```
 
 ## How to run
 
-Open the notebook in Google Colab, preferably with a GPU runtime, and run all cells. MNIST downloads automatically through Keras.
+1. Run `q1_dnn_vs_cnn_mnist.ipynb` in Google Colab, preferably with a GPU runtime. It trains both models on MNIST and saves `best_DNN.h5` and `best_CNN.h5`.
+2. Upload those two `.h5` files to the Colab session of `q2_transfer_learning_fashion_mnist.ipynb` and run it.
+
+Both datasets download automatically through Keras.
 
 ## Authors
 
